@@ -1,0 +1,1 @@
+Test branch feature/test-close for the delete-merged-branch workflow
